@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice Système de Gestion de Bibliothèque</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    
+    <h1>Gestion des Livres</h1>
+    <div class="form-container">
+        <h2>Ajouter un livre</h2>
+        <input type="text" id="titre" placeholder="Titre">
+        <input type="text" id="auteur" placeholder="Auteur">
+        <input type="text" id="quantite" placeholder="Quantité">
+        <button onclick="ajouterLivreDepuisForm()">Ajouter</button>
+    </div>
+    <h3>Liste des livres</h3>
+    <ul id="listeLivres"></ul>
+
+   
+    <h1>Gestion des Utilisateurs</h1>
+    <div class="form-container">
+        <h2>Ajouter un utilisateur</h2>
+        <input type="text" id="prenom" placeholder="Prénom">
+        <input type="text" id="nom" placeholder="Nom">
+        <input type="email" id="email" placeholder="Email">
+        <button onclick="ajouterUtilisateurDepuisForm()">Ajouter</button>
+    </div>
+    <h3>Liste des utilisateurs</h3>
+    <ul id="listeUtilisateurs"></ul>
+
+   
+    <h1>Gestion des Emprunts</h1>
+    <div class="form-container">
+        <h2>Emprunter un livre</h2>
+        <input type="email" id="emailUtilisateur" placeholder="Email de l'utilisateur">
+        <input type="text" id="titreLivre" placeholder="Titre du livre">
+        <button onclick="emprunterLivreDepuisForm()">Emprunter</button>
+    </div>
+
+    <div class="form-container">
+        <h2>Retourner un livre</h2>
+        <input type="email" id="emailUtilisateurRetour" placeholder="Email de l'utilisateur">
+        <input type="text" id="titreLivreRetour" placeholder="Titre du livre">
+        <button onclick="retournerLivreDepuisForm()">Retourner</button>
+    </div>
+
+    <h3>Emprunts actifs</h3>
+    <ul id="listeEmprunts"></ul>
+</div>
+
+<script src="script.js"></script>
+<script>
+
